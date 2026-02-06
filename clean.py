@@ -41,4 +41,5 @@ if __name__ == "__main__":
     # 保存清洗后的数据
     cleaned.to_csv(args.output, index=False)
 
-
+    # Task 3 要求：打印输出文件的 shape
+    print("Output shape:", cleaned.shape)
